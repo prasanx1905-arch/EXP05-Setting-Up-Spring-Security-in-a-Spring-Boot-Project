@@ -74,3 +74,9 @@ public class HelloController {
         return "This is a secured endpoint. You are authenticated!";
     }
 }
+## Output:
+<img width="878" height="465" alt="image" src="https://github.com/user-attachments/assets/e4dcfe4a-1057-46d5-8ad2-ea4337c56f7f" />
+
+
+## Result;
+Therefore,the program for setting up Spring Security in a Spring Boot project to secure endpoints with basic authentication and role-based access control is implemented and executed successfully.
